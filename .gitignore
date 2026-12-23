@@ -1,0 +1,15 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local secrets and tooling
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
